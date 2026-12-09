@@ -55,7 +55,7 @@ metafile = true
 
 [[files]]
 file = "mods/accurate-block-placement-reborn.pw.toml"
-hash = "218cc3a1000ae6a8749f937a31ff6cbc48191b29977da19a2a0bc548df0148ac"
+hash = "7eeeb37d53b65a6b1a5a8f3cccdd5ad447aaa12d3d74885184212babfc2279f6"
 metafile = true
 
 [[files]]
@@ -75,7 +75,7 @@ metafile = true
 
 [[files]]
 file = "mods/badoptimizations.pw.toml"
-hash = "bbd30d0fa6d15e6bdd416eb787b9d9f08a0b2fa23564ccf8c7ae39f410a7b211"
+hash = "6dfc11687f0e0f28dbda4b13c0f809460f569c20cabd2d6714889d3f5344ec06"
 metafile = true
 
 [[files]]
@@ -135,7 +135,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "20ae8988545ab254c96e59c61df18cfd7af58657a8e2badf2d9921af2481912a"
+hash = "8ae0f9f259e33cb60b3b31025450d94039f0df0a7873229fda15c8fc966cb28a"
 metafile = true
 
 [[files]]
@@ -155,17 +155,17 @@ metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "1aa14ecadb73cb1e3a6146c786e0a1b5cb0f3045bd35f928f59947ab84979fed"
+hash = "0f63e5c07ab02b5064410a2b1791a10fc749ade5ae82fafc4cf9ad1d39f609c1"
 metafile = true
 
 [[files]]
 file = "mods/dynamic-fps.pw.toml"
-hash = "84d6a2b87db74408c8fd2fd15792bad981ffbab43e1ee96b79aabded2604141c"
+hash = "4b17d4ef5dd3aece981665024cfeac12b88f869ca104ee276397543ef35b102b"
 metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
-hash = "de2e449e1257069f5b9570c66c52e30767b498c5722971a9f75a057794114d03"
+hash = "776163886f16a283c807b51dc8be1a544c90a4c7eec92a4cc435db71f339a5eb"
 metafile = true
 
 [[files]]
@@ -225,7 +225,7 @@ metafile = true
 
 [[files]]
 file = "mods/ixeris.pw.toml"
-hash = "3bb2439ed9e9fb3fa980112396aead7723bd206289b4055db74b3f560b472f7f"
+hash = "66b2458cdd67910f0d12163ea71968471cafb6452c279c599a662317a7645234"
 metafile = true
 
 [[files]]
@@ -345,12 +345,12 @@ metafile = true
 
 [[files]]
 file = "mods/yacl.pw.toml"
-hash = "7b82bfcde20d2ac0fb158c003caf5288523272ca462f519864ee424912e4e4dd"
+hash = "b8cf7111acc042453d826d6fa7725813ac32b65e7b1d026741323387023159a6"
 metafile = true
 
 [[files]]
 file = "mods/zoomify.pw.toml"
-hash = "b742862cff0de687f121aeeb7f3ac191421c9fe17a5605b51d3d21af0b009576"
+hash = "5c772345beabe377f09cb9f1228cf11a8a6a7500c7b251ac7e8fa5d32e7fefd7"
 metafile = true
 
 [[files]]
