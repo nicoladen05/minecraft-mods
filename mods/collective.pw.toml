@@ -1,13 +1,13 @@
 name = "Collective"
-filename = "collective-26.3.0-8.89.jar"
+filename = "collective-26.3.0-8.92.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/e0M1UDsY/versions/ZCSR6kTO/collective-26.3.0-8.89.jar"
+url = "https://cdn.modrinth.com/data/e0M1UDsY/versions/Cotdrdd2/collective-26.3.0-8.92.jar"
 hash-format = "sha512"
-hash = "ef645fc4db2052c0fdc6bbed8c4b10c0c30b01f454265d88da79b7e40ba5093625645a294e9cf4339d61928abdc84b4f2041bc23099316b186d92f42825ae2ff"
+hash = "918080868bbfcd1792b759c02b1f97daa0d428de9d12eda46af5f7843b5acb204854889a7c56507af497d79caec1efa9db197e78b082c85db3cfdaaf482ccca3"
 
 [update]
 [update.modrinth]
 mod-id = "e0M1UDsY"
-version = "ZCSR6kTO"
+version = "Cotdrdd2"
