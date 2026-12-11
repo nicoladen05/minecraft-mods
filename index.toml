@@ -190,7 +190,7 @@ metafile = true
 
 [[files]]
 file = "mods/fast-ip-ping.pw.toml"
-hash = "6d58bcab9d99ca3a3ecc3cf6e5391bd0f2aae6b1da3ed20d763022bc9605ecdb"
+hash = "14908dba74e93028304dc046d53e92841cfc08afec2d3f598eb2206f0c02e48d"
 metafile = true
 
 [[files]]
