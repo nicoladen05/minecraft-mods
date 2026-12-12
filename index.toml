@@ -70,7 +70,7 @@ metafile = true
 
 [[files]]
 file = "mods/axiom.pw.toml"
-hash = "e1edee0c97fc007538ac70b42a9f7f2702172be472f9d8acd9660291bccd917f"
+hash = "30f0040f4e17a34a94f2a5f9c69702ce672da35bdb3967ad46ea6505def01ba8"
 metafile = true
 
 [[files]]
@@ -135,7 +135,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "309d79968b4d5cbca7741eafc2d39c0bb49253a84656541cd68bc9bad5c2cd62"
+hash = "ed3d97d6deaf04bb36eed3b5eec131142b49b3bf2eb1ef195dc88ef2f1a4b780"
 metafile = true
 
 [[files]]
