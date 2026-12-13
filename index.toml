@@ -130,12 +130,12 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "14547eb6c0001ea7845955fecf7c0093c2a66ce838fb3e532096ebb28114d912"
+hash = "83e0dd998deba82a665b4a49ed93f144cc2615d10489ce0b2ed75c96040de4f6"
 metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "ed3d97d6deaf04bb36eed3b5eec131142b49b3bf2eb1ef195dc88ef2f1a4b780"
+hash = "1b349a0e13d2ab69041088b4dca1438ad7c3adf217506c4afa05ebcd1da68a69"
 metafile = true
 
 [[files]]
@@ -170,7 +170,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "dc58c1bbf0b6344f84dcd6f57cd67d61e0eaec018e5492ef93b858dfdbcd4324"
+hash = "885cef171cd554df294b04f3076575912e2e13724e0cc25f2b914240e1198a33"
 metafile = true
 
 [[files]]
@@ -305,12 +305,12 @@ metafile = true
 
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
-hash = "6865b44c30baa85a87c344ac9d3e0eb0135e90b26a90a6dc28bf79a363170cf9"
+hash = "7afcf5614a586c30d89923ee14be0b00ad3ab1ca5c29a024f585576850f9b1bb"
 metafile = true
 
 [[files]]
 file = "mods/sodium-shadowy-path-blocks.pw.toml"
-hash = "299f0224caf6863e058c48d6738ea544fa0a22f0f889c84dc27b5664ea0c24c6"
+hash = "d06377d2c379c219d4143e74933fba97c1a731d1b099e39424bc15fe004e8941"
 metafile = true
 
 [[files]]
@@ -325,7 +325,7 @@ metafile = true
 
 [[files]]
 file = "mods/tweakermore.pw.toml"
-hash = "4ad623f9d69130cfada2495b87771ae824638c4a1745c9b54c933e3543c7183e"
+hash = "c60a0f9b76d2164df0de97623954f07bef0a0721160a74ea8f7e58b5b67c38d6"
 metafile = true
 
 [[files]]
