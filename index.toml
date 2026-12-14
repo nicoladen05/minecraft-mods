@@ -120,7 +120,7 @@ metafile = true
 
 [[files]]
 file = "mods/chatanimation.pw.toml"
-hash = "25fb78b1df295ff5bd35dc4d9181cbfe3040f0298c7e898f2bc389395d887ccd"
+hash = "7b829792481062d91502b2851b2015dc5fbe66361ce75f2db9a211dba9500fd5"
 metafile = true
 
 [[files]]
@@ -135,7 +135,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "1b349a0e13d2ab69041088b4dca1438ad7c3adf217506c4afa05ebcd1da68a69"
+hash = "ca46a5737af0f5d164fbb234f7769278046d69b473df086c71c9ae75129e4e5a"
 metafile = true
 
 [[files]]
@@ -225,7 +225,7 @@ metafile = true
 
 [[files]]
 file = "mods/ixeris.pw.toml"
-hash = "66b2458cdd67910f0d12163ea71968471cafb6452c279c599a662317a7645234"
+hash = "3d12f7f1d9540df394a71d460cc374d46a829e8390b9071ca956aa91b95476f4"
 metafile = true
 
 [[files]]
@@ -250,7 +250,7 @@ metafile = true
 
 [[files]]
 file = "mods/midnightlib.pw.toml"
-hash = "f364f593df41130f37f525028432f9a3e1501e5781605482a1f28631cf807284"
+hash = "e123189c6bb8b18dee97245c26806a4d64448c3f743e0773c2f4e5929dff145c"
 metafile = true
 
 [[files]]
