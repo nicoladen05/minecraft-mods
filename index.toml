@@ -55,7 +55,7 @@ metafile = true
 
 [[files]]
 file = "mods/accurate-block-placement-reborn.pw.toml"
-hash = "7eeeb37d53b65a6b1a5a8f3cccdd5ad447aaa12d3d74885184212babfc2279f6"
+hash = "d3bb1a97db4e24def3a71f6c45516ae76a1633e5bfea502db202744291543e4f"
 metafile = true
 
 [[files]]
@@ -135,7 +135,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "ca46a5737af0f5d164fbb234f7769278046d69b473df086c71c9ae75129e4e5a"
+hash = "128f4fb23cbdbfd0639ebdaaa512ab53f6c8433a42dcf2f4d7f56ef7a61e7865"
 metafile = true
 
 [[files]]
@@ -210,7 +210,7 @@ metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "a7f6a1543f41198911a8b1e5e059fa0c8003365ebd6c2314e2dfa0806aff300a"
+hash = "640dda7b799a6ac12a7c78878faf1cfcaa5c8bd1bff5135a245c1bb1a968ca44"
 metafile = true
 
 [[files]]
