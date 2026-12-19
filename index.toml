@@ -135,7 +135,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "f9f99099bcc7645522f9ad5ec9a59f10316ab0693f52d32849b7f5bc5cfbef35"
+hash = "0064ab4db9ca917072367398ee0616c90db8bddd42b5c2db5c8ccd9ff9513bb9"
 metafile = true
 
 [[files]]
@@ -170,7 +170,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "885cef171cd554df294b04f3076575912e2e13724e0cc25f2b914240e1198a33"
+hash = "bcc2fee71fdfe0d65c32796092ad7874d2cec86583a2e69f9785a17ca0df9765"
 metafile = true
 
 [[files]]
