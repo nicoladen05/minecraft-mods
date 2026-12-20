@@ -80,7 +80,7 @@ metafile = true
 
 [[files]]
 file = "mods/better-block-entities.pw.toml"
-hash = "5e7a8a550f9e143b502c46aaeb13c02ea4ab60195cf0afe4a3480730a6815ee7"
+hash = "d4dc2cd1a4d96cf8d5957df63f6edd8f6d9563beb99e6cec57f96b3ac1832ccb"
 metafile = true
 
 [[files]]
@@ -135,7 +135,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "0064ab4db9ca917072367398ee0616c90db8bddd42b5c2db5c8ccd9ff9513bb9"
+hash = "ed3fca25ef62ab6cd08c5b5a92024cb294a515600e8110b151123470cb6e936f"
 metafile = true
 
 [[files]]
