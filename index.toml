@@ -105,7 +105,7 @@ metafile = true
 
 [[files]]
 file = "mods/c2me-fabric.pw.toml"
-hash = "21d83b437d13e672c12f4760320c0b487ab8fbc6bd5f5a4a051ef54a44ebea21"
+hash = "8692e241e2359e37b1682f5889f7314b1aec6dd7ba2eb111332463a5f28a1acd"
 metafile = true
 
 [[files]]
@@ -135,7 +135,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "32c0ebf235b5ae36ebf6a706213dd45e9e1a665f5ab763080cda7582518e054e"
+hash = "404ce7f7d994713540212e8629c81751683f4ec7d0a520666c6e7f5232dadaca"
 metafile = true
 
 [[files]]
@@ -155,7 +155,7 @@ metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "0f63e5c07ab02b5064410a2b1791a10fc749ade5ae82fafc4cf9ad1d39f609c1"
+hash = "29d1a58a8e4b25076a68d4d0fb2da6da5222f9befb4e3801ca633c50feac6096"
 metafile = true
 
 [[files]]
