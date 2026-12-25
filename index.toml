@@ -55,7 +55,7 @@ metafile = true
 
 [[files]]
 file = "mods/accurate-block-placement-reborn.pw.toml"
-hash = "8fb027fec8cf611a1cf2622881339afe838a77b8621a9149276eaaa843a3e23a"
+hash = "4b1f8c02c6b0434dce1b1051164cb5eee2cc838d4d56d97a7fc7c60f4cb7fdba"
 metafile = true
 
 [[files]]
@@ -80,7 +80,7 @@ metafile = true
 
 [[files]]
 file = "mods/better-block-entities.pw.toml"
-hash = "d4dc2cd1a4d96cf8d5957df63f6edd8f6d9563beb99e6cec57f96b3ac1832ccb"
+hash = "7166478444a9811297227d19f92352fec5a4106c173bcc0ea6035eb974d51d3b"
 metafile = true
 
 [[files]]
