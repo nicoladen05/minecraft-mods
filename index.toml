@@ -75,7 +75,7 @@ metafile = true
 
 [[files]]
 file = "mods/badoptimizations.pw.toml"
-hash = "6dfc11687f0e0f28dbda4b13c0f809460f569c20cabd2d6714889d3f5344ec06"
+hash = "ead850c5325b3640b309cd87901b79bb850a914f22348a14dc22c59a4d8e13e8"
 metafile = true
 
 [[files]]
@@ -115,7 +115,7 @@ metafile = true
 
 [[files]]
 file = "mods/chat-heads.pw.toml"
-hash = "56bb656b78f34b15c2b18073093179fd66dc8837ddfad55fd728e0a26fc72a0a"
+hash = "1f7f14c3dad9def2750311b696c1a529b180c7e0d60f48582741160c9287dbf4"
 metafile = true
 
 [[files]]
