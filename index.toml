@@ -90,7 +90,7 @@ metafile = true
 
 [[files]]
 file = "mods/blur-plus.pw.toml"
-hash = "c3126752c92db3ec9c1a776e55ce280bdcff43589e54bf8f4b1e0b0d54a33e01"
+hash = "fe00c75419d9c6d09699c83dc2b704b76ae3ec74a722d3b57b8114a7e78f358e"
 metafile = true
 
 [[files]]
@@ -135,7 +135,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "ef4310615bbda2318e1bdf23da64c8862f6a7890369f5752ab69899fee502d73"
+hash = "7844c6dce1753ac90247915190fe4237bc09e9298e9d7b7509d0ce2357c2b09c"
 metafile = true
 
 [[files]]
