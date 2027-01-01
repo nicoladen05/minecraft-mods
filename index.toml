@@ -80,7 +80,7 @@ metafile = true
 
 [[files]]
 file = "mods/better-block-entities.pw.toml"
-hash = "c90cd7c44b9e64c7524d0da807f47571dd25622442107ab3c0c2904bb911ea24"
+hash = "9221ff3c63fbbe43583a36ffb11d2f12ba35d5ba756a2844dc835eaee6b789c3"
 metafile = true
 
 [[files]]
@@ -90,7 +90,7 @@ metafile = true
 
 [[files]]
 file = "mods/blur-plus.pw.toml"
-hash = "fe00c75419d9c6d09699c83dc2b704b76ae3ec74a722d3b57b8114a7e78f358e"
+hash = "291b897ca30b742ad666b06ad85b7af4ce016e6ec0f54f5deb541b7132f69bd2"
 metafile = true
 
 [[files]]
